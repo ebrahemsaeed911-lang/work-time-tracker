@@ -5,9 +5,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build:css": "sass --style=expanded --no-source-map styles/main.scss:css/main.css pages/dashboard/styles/dashboard-page.scss:pages/dashboard/styles/dashboard-page.css pages/reports/styles/reports-page.scss:pages/reports/styles/reports-page.css pages/settings/styles/settings-page.scss:pages/settings/styles/settings-page.css pages/more-apps/styles/more-apps-page.scss:pages/more-apps/styles/more-apps-page.css pages/offline/styles/offline-page.scss:pages/offline/styles/offline-page.css",
-    "watch:css": "sass --watch --no-source-map styles/main.scss:css/main.css pages/dashboard/styles/dashboard-page.scss:pages/dashboard/styles/dashboard-page.css pages/reports/styles/reports-page.scss:pages/reports/styles/reports-page.css pages/settings/styles/settings-page.scss:pages/settings/styles/settings-page.css pages/more-apps/styles/more-apps-page.scss:pages/more-apps/styles/more-apps-page.css pages/offline/styles/offline-page.scss:pages/offline/styles/offline-page.css",
-    "serve": "python -m http.server 5173"
+    "build:css": "sass --style=expanded --no-source-map src/styles/main.scss:src/styles/main.css src/pages/dashboard/styles/dashboard-page.scss:src/pages/dashboard/styles/dashboard-page.css src/pages/reports/styles/reports-page.scss:src/pages/reports/styles/reports-page.css src/pages/settings/styles/settings-page.scss:src/pages/settings/styles/settings-page.css src/pages/more-apps/styles/more-apps-page.scss:src/pages/more-apps/styles/more-apps-page.css src/pages/offline/styles/offline-page.scss:src/pages/offline/styles/offline-page.css",
+    "watch:css": "sass --watch --no-source-map src/styles/main.scss:src/styles/main.css src/pages/dashboard/styles/dashboard-page.scss:src/pages/dashboard/styles/dashboard-page.css src/pages/reports/styles/reports-page.scss:src/pages/reports/styles/reports-page.css src/pages/settings/styles/settings-page.scss:src/pages/settings/styles/settings-page.css src/pages/more-apps/styles/more-apps-page.scss:src/pages/more-apps/styles/more-apps-page.css src/pages/offline/styles/offline-page.scss:src/pages/offline/styles/offline-page.css",
+    "serve": "python -m http.server 5173 --directory src"
   },
   "devDependencies": {
     "sass": "^1.105.2"
